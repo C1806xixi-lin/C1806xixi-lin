@@ -1,4 +1,4 @@
-![GPU infrastructure and LLM serving. Animated network diagram.](./assets/ai-infrastructure-banner-animated.svg)
+![GPU infrastructure for healthcare AI, with animated data flow and an AI agent workflow.](./assets/ai-infrastructure-banner-animated.svg?rev=agent)
 
 # Hi, I’m C1806xixi-lin
 
