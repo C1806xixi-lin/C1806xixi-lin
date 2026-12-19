@@ -1,4 +1,4 @@
-![GPU infrastructure and LLM serving. Animated network diagram.](https://github.com/C1806xixi-lin/C1806xixi-lin/raw/c9610b3e1b69bc55d36696eae88970f0ec84f48c/assets/ai-infrastructure-banner-animated.svg)
+![High-speed spine-leaf network fabric with animated light along the links.](https://github.com/C1806xixi-lin/C1806xixi-lin/raw/bfc0716737d1fe40f89742995ed3a374996f1dde/assets/high-speed-network-fabric.svg)
 
 # Hi, I’m C1806xixi-lin
 
