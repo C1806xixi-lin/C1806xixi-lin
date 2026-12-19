@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">High-speed network fabric for AI infrastructure</title>
+<title id="title">GPU infrastructure for healthcare AI</title>
 <desc id="desc">A blue and violet spine-leaf topology. Two spine switches connect to each of three leaf switches, with animated data packets on the links.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e1c"/><stop offset=".56" stop-color="#0b162a"/><stop offset="1" stop-color="#181833"/></linearGradient>
@@ -18,8 +18,8 @@
   <path d="M647 7h80m420 286h-87" fill="none" stroke="#7adcf5" stroke-opacity=".4"/>
 
   <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
-    <text x="48" y="125" font-size="50" font-weight="750" letter-spacing="-1.5" fill="#eef6ff">High-speed</text>
-    <text x="48" y="181" font-size="53" font-weight="750" letter-spacing="-1.5" fill="url(#ink)">network fabric</text>
+    <text x="48" y="125" font-size="49" letter-spacing="-1.4" fill="#eef6ff">GPU infrastructure</text>
+    <text x="48" y="182" font-size="49" letter-spacing="-1.4" fill="url(#ink)">for healthcare AI</text>
     <text x="51" y="227" font-size="24" font-weight="500" fill="#b5c8e2">Cluster design and LLM serving</text>
   </g>
   <path d="M52 53h24" stroke="#6ae7fa" stroke-width="3" stroke-linecap="round"/>
