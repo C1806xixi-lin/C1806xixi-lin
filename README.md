@@ -1,4 +1,4 @@
-![High-speed spine-leaf network fabric with animated light along the links.](https://github.com/C1806xixi-lin/C1806xixi-lin/raw/bfc0716737d1fe40f89742995ed3a374996f1dde/assets/high-speed-network-fabric.svg)
+![GPU infrastructure for healthcare AI. Animated spine-leaf network topology.](https://github.com/C1806xixi-lin/C1806xixi-lin/raw/a1ea5dcd4b82447914a70a7be64a6555b3c442b8/assets/high-speed-network-fabric.svg)
 
 # Hi, I’m C1806xixi-lin
 
