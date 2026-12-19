@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">High-speed network fabric for AI infrastructure</title>
+<desc id="desc">A blue and violet spine-leaf topology. Two spine switches connect to each of three leaf switches, with animated data packets on the links.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e1c"/><stop offset=".56" stop-color="#0b162a"/><stop offset="1" stop-color="#181833"/></linearGradient>
+  <linearGradient id="ink"><stop stop-color="#8df3ff"/><stop offset=".52" stop-color="#99c9fb"/><stop offset="1" stop-color="#bea9ff"/></linearGradient>
+  <linearGradient id="link"><stop stop-color="#62dffa"/><stop offset="1" stop-color="#aa8dfb"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#3e72d6" stop-opacity=".32"/><stop offset="1" stop-color="#2753ab" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#829fce" opacity=".13"/><circle r="1" fill="#99badf" opacity=".25"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="300" rx="22"/></clipPath>
+  <style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <ellipse cx="897" cy="147" rx="370" ry="216" fill="url(#halo)"/>
+  <path d="M649 0H1200V300H539Z" fill="url(#grid)"/>
+  <path d="M649 0 539 300" fill="none" stroke="#8298c8" stroke-opacity=".31"/>
+  <path d="M647 7h80m420 286h-87" fill="none" stroke="#7adcf5" stroke-opacity=".4"/>
+
+  <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+    <text x="48" y="125" font-size="50" font-weight="750" letter-spacing="-1.5" fill="#eef6ff">High-speed</text>
+    <text x="48" y="181" font-size="53" font-weight="750" letter-spacing="-1.5" fill="url(#ink)">network fabric</text>
+    <text x="51" y="227" font-size="24" font-weight="500" fill="#b5c8e2">Cluster design and LLM serving</text>
+  </g>
+  <path d="M52 53h24" stroke="#6ae7fa" stroke-width="3" stroke-linecap="round"/>
+  <text x="89" y="59" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="650" letter-spacing="2.7" fill="#afd1ed">C1806xixi-lin</text>
+  <path d="M52 257h383" stroke="#7e9acb" stroke-opacity=".32"/><path d="M52 257h40" stroke="url(#link)" stroke-width="2"/>
+
+  <g font-family="ui-monospace,Consolas,monospace">
+    <path d="M655 41v-14h14m469 0h14v14m-497 218v14h14m469 0h14v-14" fill="none" stroke="#86a9d6" stroke-opacity=".62"/>
+    <text x="678" y="32" font-size="15" fill="#a9d1ed" font-weight="700" letter-spacing="1.2">SPINE / LEAF</text>
+    <path d="M793 27h334m-449 246h449" fill="none" stroke="#82a7d6" stroke-opacity=".38" stroke-dasharray="2 6"/>
+    <path d="M710 73h406m-406 117h406m-406 54h406" stroke="#82a7d6" stroke-opacity=".15" stroke-dasharray="3 5"/>
+    <path d="M830 89v14l68 54v17" fill="none" stroke="#61e5ff" stroke-opacity=".57" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M830 89v17l-56 49v19" fill="none" stroke="#7cbcff" stroke-opacity=".57" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M830 89v9l192 62v14" fill="none" stroke="#5aceff" stroke-opacity=".57" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M968 89v9l-194 62v14" fill="none" stroke="#b29bff" stroke-opacity=".57" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M968 89v14l-70 54v17" fill="none" stroke="#ba9fff" stroke-opacity=".57" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M968 89v17l54 49v19" fill="none" stroke="#8bafff" stroke-opacity=".57" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M774 206v31" fill="none" stroke="#67dcfb" stroke-opacity=".54" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M898 206v31" fill="none" stroke="#98aaff" stroke-opacity=".54" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M1022 206v31" fill="none" stroke="#b29bff" stroke-opacity=".54" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="motion"><g opacity="0">
+ <circle r="12" fill="#61e5ff" opacity=".13"/><circle r="6.5" fill="#61e5ff" opacity=".32"/><circle r="3.5" fill="#61e5ff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M830 89v14l68 54v17"  dur="3.2s" begin="-1s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="3.2s" begin="-1s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#7cbcff" opacity=".13"/><circle r="6.5" fill="#7cbcff" opacity=".32"/><circle r="3.5" fill="#7cbcff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M830 89v17l-56 49v19" keyPoints="1;0" keyTimes="0;1" calcMode="linear" dur="3.4s" begin="-0.7s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="3.4s" begin="-0.7s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#5aceff" opacity=".13"/><circle r="6.5" fill="#5aceff" opacity=".32"/><circle r="3.5" fill="#5aceff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M830 89v9l192 62v14"  dur="4.6s" begin="-2.6s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="4.6s" begin="-2.6s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#b29bff" opacity=".13"/><circle r="6.5" fill="#b29bff" opacity=".32"/><circle r="3.5" fill="#b29bff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M968 89v9l-194 62v14" keyPoints="1;0" keyTimes="0;1" calcMode="linear" dur="4.2s" begin="-1.4s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="4.2s" begin="-1.4s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#ba9fff" opacity=".13"/><circle r="6.5" fill="#ba9fff" opacity=".32"/><circle r="3.5" fill="#ba9fff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M968 89v14l-70 54v17"  dur="3.7s" begin="-3.1s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="3.7s" begin="-3.1s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#8bafff" opacity=".13"/><circle r="6.5" fill="#8bafff" opacity=".32"/><circle r="3.5" fill="#8bafff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M968 89v17l54 49v19" keyPoints="1;0" keyTimes="0;1" calcMode="linear" dur="3.4s" begin="-2.5s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="3.4s" begin="-2.5s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#67dcfb" opacity=".13"/><circle r="6.5" fill="#67dcfb" opacity=".32"/><circle r="3.5" fill="#67dcfb"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M774 206v31"  dur="2.4s" begin="-1.25s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="2.4s" begin="-1.25s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#98aaff" opacity=".13"/><circle r="6.5" fill="#98aaff" opacity=".32"/><circle r="3.5" fill="#98aaff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M898 206v31" keyPoints="1;0" keyTimes="0;1" calcMode="linear" dur="2.9s" begin="-2.25s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="2.9s" begin="-2.25s" repeatCount="indefinite"/>
+ </g>
+<g opacity="0">
+ <circle r="12" fill="#b29bff" opacity=".13"/><circle r="6.5" fill="#b29bff" opacity=".32"/><circle r="3.5" fill="#b29bff"/><circle r="1.4" fill="#f5fbff"/>
+ <animateMotion path="M1022 206v31"  dur="2.6s" begin="-0.5s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.13;.85;1" dur="2.6s" begin="-0.5s" repeatCount="indefinite"/>
+ </g></g>
+    <g transform="translate(782,57)">
+ <rect width="96" height="32" rx="8" fill="#101f38" stroke="#70d7f2" stroke-opacity=".72"/>
+ <path d="M8 31h80" stroke="url(#link)" stroke-opacity=".65"/>
+ <rect x="12" y="13" width="4" height="6" rx="1" fill="#8debfc"/><rect x="19" y="13" width="4" height="6" rx="1" fill="#587ba9"/><rect x="26" y="13" width="4" height="6" rx="1" fill="#587ba9"/>
+ <text x="34" y="20" font-size="11.4" font-weight="700" fill="#d9efff" letter-spacing=".5">SPINE 01</text>
+ </g>
+<g transform="translate(920,57)">
+ <rect width="96" height="32" rx="8" fill="#101f38" stroke="#70d7f2" stroke-opacity=".72"/>
+ <path d="M8 31h80" stroke="url(#link)" stroke-opacity=".65"/>
+ <rect x="12" y="13" width="4" height="6" rx="1" fill="#8debfc"/><rect x="19" y="13" width="4" height="6" rx="1" fill="#587ba9"/><rect x="26" y="13" width="4" height="6" rx="1" fill="#587ba9"/>
+ <text x="34" y="20" font-size="11.4" font-weight="700" fill="#d9efff" letter-spacing=".5">SPINE 02</text>
+ </g>
+    <g transform="translate(726,174)">
+ <rect width="96" height="32" rx="8" fill="#101f38" stroke="#8ea6e8" stroke-opacity=".72"/>
+ <path d="M8 31h80" stroke="url(#link)" stroke-opacity=".65"/>
+ <rect x="12" y="13" width="4" height="6" rx="1" fill="#8debfc"/><rect x="19" y="13" width="4" height="6" rx="1" fill="#587ba9"/><rect x="26" y="13" width="4" height="6" rx="1" fill="#587ba9"/>
+ <text x="34" y="20" font-size="11.4" font-weight="700" fill="#d9efff" letter-spacing=".5">LEAF 01</text>
+ </g>
+<g transform="translate(850,174)">
+ <rect width="96" height="32" rx="8" fill="#101f38" stroke="#8ea6e8" stroke-opacity=".72"/>
+ <path d="M8 31h80" stroke="url(#link)" stroke-opacity=".65"/>
+ <rect x="12" y="13" width="4" height="6" rx="1" fill="#8debfc"/><rect x="19" y="13" width="4" height="6" rx="1" fill="#587ba9"/><rect x="26" y="13" width="4" height="6" rx="1" fill="#587ba9"/>
+ <text x="34" y="20" font-size="11.4" font-weight="700" fill="#d9efff" letter-spacing=".5">LEAF 02</text>
+ </g>
+<g transform="translate(974,174)">
+ <rect width="96" height="32" rx="8" fill="#101f38" stroke="#8ea6e8" stroke-opacity=".72"/>
+ <path d="M8 31h80" stroke="url(#link)" stroke-opacity=".65"/>
+ <rect x="12" y="13" width="4" height="6" rx="1" fill="#8debfc"/><rect x="19" y="13" width="4" height="6" rx="1" fill="#587ba9"/><rect x="26" y="13" width="4" height="6" rx="1" fill="#587ba9"/>
+ <text x="34" y="20" font-size="11.4" font-weight="700" fill="#d9efff" letter-spacing=".5">LEAF 03</text>
+ </g>
+    <g><rect x="761" y="237" width="26" height="15" rx="3" fill="#132441" stroke="#83afdf" stroke-opacity=".68"/><path d="M767 244.5h8" stroke="#67dcfb" stroke-width="1.5" stroke-linecap="round"/><circle cx="780" cy="244.5" r="1.3" fill="#9edff7"/></g><g><rect x="885" y="237" width="26" height="15" rx="3" fill="#132441" stroke="#83afdf" stroke-opacity=".68"/><path d="M891 244.5h8" stroke="#98aaff" stroke-width="1.5" stroke-linecap="round"/><circle cx="904" cy="244.5" r="1.3" fill="#9edff7"/></g><g><rect x="1009" y="237" width="26" height="15" rx="3" fill="#132441" stroke="#83afdf" stroke-opacity=".68"/><path d="M1015 244.5h8" stroke="#b29bff" stroke-width="1.5" stroke-linecap="round"/><circle cx="1028" cy="244.5" r="1.3" fill="#9edff7"/></g>
+  </g>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="21" fill="none" stroke="#6280b5" stroke-opacity=".46"/>
+</svg>
